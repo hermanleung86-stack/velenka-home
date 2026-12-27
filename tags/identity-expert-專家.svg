@@ -12,5 +12,6 @@
 .emblem .cut{fill:#f7ecd4}
 .emblem .brass{fill:#b08d4f}
 .emblem .line{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.emblem .cutline{fill:none;stroke:#f7ecd4;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <circle class="face" cx="80" cy="48.5" r="44"/><circle class="ring2" cx="80" cy="48.5" r="40.5"/><circle class="ring3" cx="80" cy="48.5" r="37.5"/><ellipse class="highlight" cx="63" cy="27" rx="19" ry="9" transform="rotate(-24 63 27)"/><g class="emblem" transform="translate(80 48.5)"><rect x="-4.5" y="-27" width="9" height="11" rx="2"/><rect x="-4.5" y="-27" width="9" height="11" rx="2" transform="rotate(45)"/><rect x="-4.5" y="-27" width="9" height="11" rx="2" transform="rotate(90)"/><rect x="-4.5" y="-27" width="9" height="11" rx="2" transform="rotate(135)"/><rect x="-4.5" y="-27" width="9" height="11" rx="2" transform="rotate(180)"/><rect x="-4.5" y="-27" width="9" height="11" rx="2" transform="rotate(225)"/><rect x="-4.5" y="-27" width="9" height="11" rx="2" transform="rotate(270)"/><rect x="-4.5" y="-27" width="9" height="11" rx="2" transform="rotate(315)"/><circle cx="0" cy="0" r="16.5"/><circle class="cut" cx="0" cy="0" r="7"/><circle class="brass" cx="0" cy="0" r="3"/></g></svg>

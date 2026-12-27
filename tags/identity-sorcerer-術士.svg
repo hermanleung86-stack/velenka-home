@@ -12,5 +12,6 @@
 .emblem .cut{fill:#f7ecd4}
 .emblem .brass{fill:#b08d4f}
 .emblem .line{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.emblem .cutline{fill:none;stroke:#f7ecd4;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <circle class="face" cx="80" cy="48.5" r="44"/><circle class="ring2" cx="80" cy="48.5" r="40.5"/><circle class="ring3" cx="80" cy="48.5" r="37.5"/><ellipse class="highlight" cx="63" cy="27" rx="19" ry="9" transform="rotate(-24 63 27)"/><g class="emblem" transform="translate(80 48.5)"><path d="M4,-28 C2,-18 8,-10 16,3 L-15,3 C-9,-8 -4,-18 4,-28 Z"/><path class="brass" d="M-13,-1 Q1,4 14,-1 L16,3 L-15,3 Z"/><ellipse cx="0" cy="8" rx="26" ry="6"/><circle class="cut" cx="-2" cy="-13" r="2.4"/><circle class="brass" cx="5" cy="-19" r="1.8"/></g></svg>
